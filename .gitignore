@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Local run outputs (keep small snapshots committed via the publish flow,
+# but ignore the throwaway test directories)
+/out_test
